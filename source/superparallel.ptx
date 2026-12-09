@@ -7,6 +7,56 @@
 	<statement>
 		<p>If two lines are sensed parallels to a third line, they are also sensed parallels to each other.</p>
 	</statement>
+	<proof>
+		<p>
+		Let <m>\ell</m> and <m>m</m> be sensed parallels to <m>n</m>, both from
+		the same direction. We consider two cases. In the first case, <m>\ell</m>
+		and <m>m</m> are on opposite sides of <m>n</m>. Place a point <m>P</m> on
+		<m>m</m> and <m>Q</m> on <m>\ell</m>. By the Plane Separation Postulate,
+		<m>\overline{PQ}</m> must intersect <m>n</m> at a point <m>R</m>.
+		</p>
+
+		<image source="images/asset-5-4-1a.png"/>
+		<p>
+		Note that <m>\ell</m> and <m>m</m> cannot intersect, since this would
+		imply an intersection on <m>n</m> by the Plane Separation Postulate. Since
+		<m>m</m> is the sensed parallel to <m>n</m>, <m>n</m> is also the sensed
+		parallel to <m>m</m> So, <m>m</m> and <m>n</m> form an omega triangle
+		<m>\triangle PR\omega</m>. Place a point <m>S</m> anywhere in the interior
+		of this omega triangle. By Lemma 5.3.16, the ray
+		<m>\overrightarrow{PS}</m> must intersect <m>n</m> at a point <m>X</m>.
+		Now, since <m>\ell</m> is the sensed parallel to <m>n</m>, <m>n</m> is
+		also the sensed parallel to <m>\ell</m>. So, <m>\overrightarrow{PS}</m>
+		must intersect <m>\ell</m>, or else we violate Theorem 5.3.12. In fact,
+		this means that there cannot be a sensed parallel to <m>\ell</m> through a
+		point <m>P\in m</m> that lies between <m>m</m> and <m>\ell</m>. So,
+		<m>m</m> and <m>\ell</m> must be sensed parallels to each other.
+		</p>
+
+		<p>
+		In the second case, <m>\ell</m> and <m>m</m> lie on the same side as
+		<m>n</m>. Without loss of generality, we suppose these two lines lie above
+		<m>n</m>. Once again, <m>\ell</m> and <m>m</m> cannot intersect or else we
+		violate Theorem 5.3.12. Place a point <m>P</m> on <m>m</m> and <m>Q</m> on
+		<m>n</m> and construct segment <m>\overline{PQ}</m>.
+		</p>
+
+		<image source="images/asset-5-4-1b.png"/>
+		<p>
+		Once again, we observe the omega triangle formed by <m>m</m> and <m>n</m>.
+		We place a point <m>S</m> in this omega triangle. If <m>S</m> lies between
+		<m>\ell</m> and <m>n</m>, the Plane Separation Postulate proves that
+		<m>\overrightarrow{PS}</m> intersects <m>\ell</m>. If <m>S</m> lies
+		between <m>m</m> and <m>\ell</m>, then Lemma 5.3.16 implies that
+		<m>\overrightarrow{PS}</m> intersects <m>n</m> at a point <m>R</m>. Since
+		<m>S</m> and <m>R</m> lie in different half planes separated by
+		<m>\ell</m>, the Plane Separation Postulate implies that
+		<m>\overrightarrow{PS}</m> intersects <m>\ell</m>. Finally, if <m>S</m>
+		lies on <m>\ell</m>, then <m>\overrightarrow{PS}</m> trivially intersects
+		<m>\ell</m>. For the same reasoning applied in the first case, <m>m</m>
+		and <m>\ell</m> must be sensed parallels to each other, as desired.
+		</p>
+	</proof>
 </theorem>
 
 <theorem>
@@ -24,6 +74,32 @@
 	<statement>
 		<p>The non-right angles in a Saccheri quadrilateral are congruent.</p>
 	</statement>
+	<proof>
+		<p>
+		Consider the Saccheri quadrilateral with vertices ABCD such that
+		<m>\overline{AD}\cong\overline{BC}</m> and
+		<m>m\angle DAB=m\angle CBA=\pi/2</m>.
+		</p>
+
+		<image source="images/asset-5-4-4a.png"/>
+		<p>
+		We construct the segments <m>\overline{AC}</m> and <m>\overline{BD}</m>.
+		</p>
+
+		<image source="images/asset-5-4-4b.png"/>
+		<p>
+		By reflexivity, <m>\overline{AB}\cong\overline{AB}</m>. So,
+		Side-Angle-Side implies that <m>\overline{AC}\cong\overline{BD}</m>. Once
+		again, reflexivity implies that <m>\overline{CD}\cong\overline{CD}</m> and
+		we can apply Side-Side-Side on triangles <m>\triangle ACD</m> and
+		<m>\triangle BDC</m> to get that
+		<md>
+			\triangle ACD\cong\triangle BDC.
+		</md>
+		Thus, <m>\angle ADC\cong\angle BCD</m> and the non-right angles in a
+		Saccheri quadrilateral are congruent.
+		</p>
+	</proof>
 </theorem>
 
 <theorem>
@@ -36,6 +112,11 @@
 	<statement>
 		<p>Let <m>ABCD</m> be a Saccheri quadrilateral with right angles at <m>A</m> and <m>B.</m> Prove that <m>\angle AD\Omega \cong \angle BC\Omega.</m></p>
 	</statement>
+	<proof>
+        <p>
+            Consider a Saccheri quadrilateral <m>ABCD</m> with right angles at <m>A</m> and <m>B</m>. Using the parallel postulate, we will consider the sensed parallels through <m>C</m> and <m>D</m> parallel to <m>\overline{AB}</m>. Now, we have omega triangles using <m>AD</m> and <m>BC</m> respectively. By the definition of a Saccheri quadrilateral, we know that the right angles are congruent to adjacent sides. This means, <m>\overline{AD} \cong \overline{BC} </m>. Additionally, we know that <m>\angle BCΩ</m> forms a linear pair with our known right angle at B and <m>\angle BCΩ</m> must be equal to a right angle. Therefore, we can apply angle-side congruence of omega triangles. So, <m>\Omega\triangle BC \cong \Omega\triangle AD</m>. Then, by CPCTC, <m>\angle AD\Omega \cong \angle BCΩ\Omega</m> must hold true. 
+        </p>
+	</proof>
 </lemma>
 
 <theorem>

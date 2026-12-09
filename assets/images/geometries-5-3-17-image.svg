@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   version="1.1"
+   width="600"
+   height="600"
+   id="svg10"
+   sodipodi:docname="geometries-5-3-17-image.svg"
+   inkscape:version="1.3.2 (091e20e, 2023-11-25, custom)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview10"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     showguides="true"
+     inkscape:zoom="0.86335878"
+     inkscape:cx="655"
+     inkscape:cy="420.45093"
+     inkscape:window-width="1920"
+     inkscape:window-height="1112"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg10" />
+  <defs
+     id="defs1" />
+  <path
+     fill="none"
+     stroke="#000000"
+     paint-order="fill stroke markers"
+     d="m 591.19087,300.8448 c 0,162.21989 -131.5052,293.72509 -293.72509,293.72509 -162.21989,0 -293.7250922,-131.5052 -293.7250922,-293.72509 0,-162.21989 131.5052022,-293.7250951 293.7250922,-293.7250951 162.21989,0 293.72509,131.5052051 293.72509,293.7250951 z"
+     stroke-opacity="1"
+     stroke-linecap="round"
+     stroke-linejoin="round"
+     stroke-miterlimit="10"
+     id="path2" />
+  <path
+     fill="none"
+     stroke="#000000"
+     paint-order="fill stroke markers"
+     d="M 12.770778,228.57317 C 199.16115,275.88954 394.82316,272.4176 579.41749,218.51825"
+     stroke-opacity="1"
+     stroke-linecap="round"
+     stroke-linejoin="round"
+     stroke-miterlimit="10"
+     id="path3" />
+  <path
+     fill="none"
+     stroke="#000000"
+     paint-order="fill stroke markers"
+     d="M 579.41749,218.51825 C 391.45518,273.40101 204.09217,330.31578 17.361338,389.25256"
+     stroke-opacity="1"
+     stroke-linecap="round"
+     stroke-linejoin="round"
+     stroke-miterlimit="10"
+     id="path4" />
+  <path
+     fill="none"
+     stroke="#000000"
+     paint-order="fill stroke markers"
+     d="M 172.21823,566.52785 C 253.96996,393.11089 283.83601,199.755 258.21844,9.7536139"
+     stroke-opacity="1"
+     stroke-linecap="round"
+     stroke-linejoin="round"
+     stroke-miterlimit="10"
+     id="path5" />
+  <path
+     fill="#444444"
+     stroke="none"
+     paint-order="stroke fill markers"
+     d="m 262.99442,261.526 c 0,1.65685 -1.34314,3 -3,3 -1.65685,0 -3,-1.34315 -3,-3 0,-1.65686 1.34315,-3 3,-3 1.65686,0 3,1.34314 3,3 z"
+     fill-opacity="1"
+     id="path6" />
+  <path
+     fill="none"
+     stroke="#000000"
+     paint-order="fill stroke markers"
+     d="m 262.99442,261.526 c 0,1.65685 -1.34314,3 -3,3 -1.65685,0 -3,-1.34315 -3,-3 0,-1.65686 1.34315,-3 3,-3 1.65686,0 3,1.34314 3,3 z"
+     stroke-opacity="1"
+     stroke-linecap="round"
+     stroke-linejoin="round"
+     stroke-miterlimit="10"
+     id="path7" />
+  <text
+     fill="#444444"
+     stroke="none"
+     font-family="geogebra-sans-serif, sans-serif"
+     font-size="24px"
+     font-style="normal"
+     font-weight="normal"
+     text-decoration="normal"
+     x="263.85767"
+     y="255.8709"
+     text-anchor="start"
+     dominant-baseline="alphabetic"
+     fill-opacity="1"
+     id="text7">A</text>
+  <path
+     fill="#444444"
+     stroke="none"
+     paint-order="stroke fill markers"
+     d="m 254.82069,316.41565 c 0,1.65685 -1.34315,3 -3,3 -1.65686,0 -3,-1.34315 -3,-3 0,-1.65686 1.34314,-3 3,-3 1.65685,0 3,1.34314 3,3 z"
+     fill-opacity="1"
+     id="path8" />
+  <path
+     fill="none"
+     stroke="#000000"
+     paint-order="fill stroke markers"
+     d="m 254.82069,316.41565 c 0,1.65685 -1.34315,3 -3,3 -1.65686,0 -3,-1.34315 -3,-3 0,-1.65686 1.34314,-3 3,-3 1.65685,0 3,1.34314 3,3 z"
+     stroke-opacity="1"
+     stroke-linecap="round"
+     stroke-linejoin="round"
+     stroke-miterlimit="10"
+     id="path9" />
+  <text
+     fill="#444444"
+     stroke="none"
+     font-family="geogebra-sans-serif, sans-serif"
+     font-size="24px"
+     font-style="normal"
+     font-weight="normal"
+     text-decoration="normal"
+     x="255.85767"
+     y="310.87091"
+     text-anchor="start"
+     dominant-baseline="alphabetic"
+     fill-opacity="1"
+     id="text9">B</text>
+</svg>

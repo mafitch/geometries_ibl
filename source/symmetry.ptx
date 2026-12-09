@@ -23,18 +23,273 @@
 		<statement>
 			<p>Demonstrate <m>T(x,y)=(-y,x)</m> is not a symmetry of the set <m>\{ (0,0), (1,0), (1,1), (0,1) \}.</m></p>
 		</statement>
+		<solution>
+			<p>
+			For the transformation <m>T(x,y)=(-y,x)</m> for the set <m> \{(0,0),(1,0),(1,1),(0,1)\}</m>, if we list the outputs; <m>(x,y) = \{(0,0),(1,0),(1,1),(0,1)\}</m> and <m>(-y,x) = \{(0,0),(0,1),(-1,1),(-1,0)\}</m>, we can see that <m>(-1,1)</m> and <m>(-1,0)</m> are not part of <m>(x,y)</m> so it is not a symmetry.
+			</p>
+		</solution>
 	</exercise>
 
 	<exercise>
 		<statement>
 			<p>What points do you have to add to <m>\{ (1,1), (-1,1), (-1,-1), (1,-1), (1,0) \}</m> so <m>T(x,y)=(-y,x)</m> is a symmetry of this set?</p>
 		</statement>
+		<solution>
+			<p>
+			Let
+			<md>
+				A=\{(1,1),(-1,1),(-1-1),(1,-1),(1,0)\}.
+			</md>
+			First, we see the output of <m>A</m> under <m>T</m>.
+			</p>
+
+			
+			<tabular>
+				<col halign="center" right="minor"/>
+				<col halign="center" right="minor"/>
+				<col halign="center"/>
+				<row bottom="minor">
+				<cell><m>(x,y)</m></cell>
+				<cell><m>T(x,y)</m></cell>
+				<cell><m>\in A</m>?</cell>
+				</row>
+
+				<row>
+				<cell><m>(1,1)</m></cell>
+				<cell><m>(-1,1)</m></cell>
+				<cell>Yes</cell>
+				</row>
+
+				<row>
+				<cell><m>(-1,1)</m></cell>
+				<cell><m>(-1,-1)</m></cell>
+				<cell>Yes</cell>
+				</row>
+
+				<row>
+				<cell><m>(-1,-1)</m></cell>
+				<cell><m>(1,-1)</m></cell>
+				<cell>Yes</cell>
+				</row>
+
+				<row>
+				<cell><m>(1,-1)</m></cell>
+				<cell><m>(1,1)</m></cell>
+				<cell>Yes</cell>
+				</row>
+
+				<row>
+				<cell><m>(1,0)</m></cell>
+				<cell><m>(0,1)</m></cell>
+				<cell>No</cell>
+				</row>
+			</tabular>
+			
+			<p>
+			Since <m>T(1,0)=(0,1)</m> is not in <m>A</m>, we must add <m>(0,1)</m> to
+			<m>A</m>. Now,
+			<md>
+				A=\{(1,1),(-1,1),(-1-1),(1,-1),(1,0),(0,1)\}
+			</md>
+			and our table becomes
+			</p>
+
+			<tabular>
+				<col halign="center" right="minor"/>
+				<col halign="center" right="minor"/>
+				<col halign="center"/>
+				<row bottom="minor">
+				<cell><m>(x,y)</m></cell>
+				<cell><m>T(x,y)</m></cell>
+				<cell><m>\in A</m>?</cell>
+				</row>
+
+				<row>
+				<cell><m>(1,1)</m></cell>
+				<cell><m>(-1,1)</m></cell>
+				<cell>Yes</cell>
+				</row>
+
+				<row>
+				<cell><m>(-1,1)</m></cell>
+				<cell><m>(-1,-1)</m></cell>
+				<cell>Yes</cell>
+				</row>
+
+				<row>
+				<cell><m>(-1,-1)</m></cell>
+				<cell><m>(1,-1)</m></cell>
+				<cell>Yes</cell>
+				</row>
+
+				<row>
+				<cell><m>(1,-1)</m></cell>
+				<cell><m>(1,1)</m></cell>
+				<cell>Yes</cell>
+				</row>
+
+				<row>
+				<cell><m>(1,0)</m></cell>
+				<cell><m>(0,1)</m></cell>
+				<cell>Yes</cell>
+				</row>
+
+				<row>
+				<cell><m>(0,1)</m></cell>
+				<cell><m>(-1,0)</m></cell>
+				<cell>No</cell>
+				</row>
+			</tabular>	
+
+			<p>
+			So, we add <m>(-1,0)</m> to A:
+			<md>
+				A=\{(1,1),(-1,1),(-1-1),(1,-1),(1,0),(0,1),(-1,0)\}
+			</md>
+			</p>
+
+			<tabular>
+				<col halign="center" right="minor"/>
+				<col halign="center" right="minor"/>
+				<col halign="center"/>
+				<row bottom="minor">
+				<cell><m>(x,y)</m></cell>
+				<cell><m>T(x,y)</m></cell>
+				<cell><m>\in A</m>?</cell>
+				</row>
+
+				<row>
+				<cell><m>(1,1)</m></cell>
+				<cell><m>(-1,1)</m></cell>
+				<cell>Yes</cell>
+				</row>
+
+				<row>
+				<cell><m>(-1,1)</m></cell>
+				<cell><m>(-1,-1)</m></cell>
+				<cell>Yes</cell>
+				</row>
+
+				<row>
+				<cell><m>(-1,-1)</m></cell>
+				<cell><m>(1,-1)</m></cell>
+				<cell>Yes</cell>
+				</row>
+
+				<row>
+				<cell><m>(1,-1)</m></cell>
+				<cell><m>(1,1)</m></cell>
+				<cell>Yes</cell>
+				</row>
+
+				<row>
+				<cell><m>(1,0)</m></cell>
+				<cell><m>(0,1)</m></cell>
+				<cell>Yes</cell>
+				</row>
+
+				<row>
+				<cell><m>(0,1)</m></cell>
+				<cell><m>(-1,0)</m></cell>
+				<cell>Yes</cell>
+				</row>
+
+				<row>
+				<cell><m>(-1,0)</m></cell>
+				<cell><m>(0,-1)</m></cell>
+				<cell>No</cell>
+				</row>
+			</tabular>
+			
+
+			<p>
+			Now, we must add <m>(0,-1)</m> to A:
+			<md>
+				A=\{(1,1),(-1,1),(-1-1),(1,-1),(1,0),(0,1),(-1,0),(0,-1)\}
+			</md>
+			</p>
+
+			
+			<tabular>
+				<col halign="center" right="minor"/>
+				<col halign="center" right="minor"/>
+				<col halign="center"/>
+				<row bottom="minor">
+				<cell><m>(x,y)</m></cell>
+				<cell><m>T(x,y)</m></cell>
+				<cell><m>\in A</m>?</cell>
+				</row>
+
+				<row>
+				<cell><m>(1,1)</m></cell>
+				<cell><m>(-1,1)</m></cell>
+				<cell>Yes</cell>
+				</row>
+
+				<row>
+				<cell><m>(-1,1)</m></cell>
+				<cell><m>(-1,-1)</m></cell>
+				<cell>Yes</cell>
+				</row>
+
+				<row>
+				<cell><m>(-1,-1)</m></cell>
+				<cell><m>(1,-1)</m></cell>
+				<cell>Yes</cell>
+				</row>
+
+				<row>
+				<cell><m>(1,-1)</m></cell>
+				<cell><m>(1,1)</m></cell>
+				<cell>Yes</cell>
+				</row>
+
+				<row>
+				<cell><m>(1,0)</m></cell>
+				<cell><m>(0,1)</m></cell>
+				<cell>Yes</cell>
+				</row>
+
+				<row>
+				<cell><m>(0,1)</m></cell>
+				<cell><m>(-1,0)</m></cell>
+				<cell>Yes</cell>
+				</row>
+
+				<row>
+				<cell><m>(-1,0)</m></cell>
+				<cell><m>(0,-1)</m></cell>
+				<cell>Yes</cell>
+				</row>
+
+				<row>
+				<cell><m>(0,-1)</m></cell>
+				<cell><m>(1,0)</m></cell>
+				<cell>Yes</cell>
+				</row>
+			</tabular>
+			
+
+			<p>
+			Now that we have added <m>(0,1)</m>, <m>(-1,0)</m>, and <m>(0,-1)</m> to
+			<m>A</m>, <m>T(x,y)=(-y,x)</m> is now a symmetry of <m>A</m>.
+			</p>
+		</solution>
 	</exercise>
 
 	<exercise>
 		<statement>
 			<p>List all symmetries of a square by labeling the vertices and giving the type and parameters for the transformations.</p>
 		</statement>
+		<solution>
+			<p>
+			The symmetries of a square are four unique rotational symmetries by
+			integer multiples of <m>90^{\circ}</m> and four reflective symmetries by
+			reflecting over a horizontal bisector of the shape, a vertical bisector,
+			and over the bisectors attained by connecting the two pairs of opposing
+			corners. This is the group <m>D_{8}</m> in abstract algebra.
+			</p>
+		</solution>
 	</exercise>
 
 	<exercise>
@@ -47,10 +302,38 @@
 		<introduction>
 			<p>For one of the regular <m>n</m>-gons check the following.</p>
 		</introduction>
-		<task><statement><p> What is the composition of two rotational symmetries?</p></statement></task>
-		<task><statement><p> What is the composition of two reflectional symmetries?</p></statement></task>
-		<task><statement><p> What is the composition of a rotational and a reflectional symmetry?</p></statement></task>
-		<task><statement><p> What is the smallest number of symmetries you can use to generate all the symmetries? Your response should be specific functions like a rotation of angle <m>\pi/7</m> and a reflection over the line segment <m>\overline{AB}</m>.</p></statement></task>
+		<task>
+			<statement><p> What is the composition of two rotational symmetries?</p></statement>
+			<solution>
+				<p>
+					The composition of two rotations is another rotation or no movement.
+				</p>
+			</solution>
+		</task>
+		<task>
+			<statement><p> What is the composition of two reflectional symmetries?</p></statement>
+			<solution>
+				<p>
+			        The composition of two reflections is a rotation or no movement.
+				</p>
+			</solution>
+		</task>
+		<task>
+			<statement><p> What is the composition of a rotational and a reflectional symmetry?</p></statement>
+			<solution>
+				<p>
+			        The composition of a rotation and a reflection is a different reflection.
+				</p>
+			</solution>
+		</task>
+		<task>
+			<statement><p> What is the smallest number of symmetries you can use to generate all the symmetries? Your response should be specific functions like a rotation of angle <m>\pi/7</m> and a reflection over the line segment <m>\overline{AB}</m>.</p></statement>
+			<solution>
+				<p>
+					The smallest subgroup of <m>D_{8}</m> that generates the group is either one of the <m>90^{\circ}</m> or <m>270^{\circ}</m> rotations and any one of the reflections. Either of those two rotations generate all other rotations, at which point applying each rotation to our chosen reflection gives us the three unchosen reflections.
+				</p>
+			</solution>
+		</task>
 	</exercise>
 
 	<exercise>
@@ -63,6 +346,15 @@
 		<statement>
 			<p>Draw some regular <m>n</m>-gon. Color in the <m>n</m>-gon so that the colored figure maintains the reflectional symmetries, but not the rotational symmetries.</p>
 		</statement>
+		<solution>
+			<image source="images/asset-4-4-9.png"/>
+			<p>
+			This figure can be reflected only across the vertical line that intersects
+			the top vertex in order to maintain symmetry. This figure has no
+			rotational symmetries, since the shaded rectangles would therefore move
+			places.
+			</p>
+		</solution>
 	</exercise>
 
 	<exercise>
@@ -81,6 +373,18 @@
 		<statement>
 			<p>Draw a figure that has translational symmetry and rotational symmetry.</p>
 		</statement>
+		<solution>
+			<p>
+			Consider the lattice points <m>A=\{(n,m):n,m\in\mathbb{Z}\}</m>.
+			</p>
+
+			<image source="images/asset-4-4-12.png"/>
+			<p>
+			This figure can be translated, where the vectors are from one lattice
+			point to another. This figure can also be rotated about any lattice point
+			by <m>\pi/4</m>.
+			</p>
+		</solution>
 	</exercise>
 
 	<exercise>

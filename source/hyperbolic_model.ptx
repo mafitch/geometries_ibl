@@ -13,15 +13,46 @@
 	</introduction>
 	<task>
 		<statement><p>Triangle using at least two lines that are diameters</p></statement>
+		<solution>
+          <p>
+            We make two diameters and a circular arc that intersects the two diameters.
+          </p>
+
+          <image source="images/asset-5-2-1a.png"/>
+		</solution>
 	</task>
 	<task>
 		<statement><p>Triangle using exactly one line that is a diameter</p></statement>
+		<solution>
+          <p>
+            We make one diameter then two circular arcs that intersect the diameter.
+          </p>
+
+          <image source="images/asset-5-2-1b.png"/>
+		</solution>
 	</task>
 	<task>
 		<statement><p>Triangle using no lines that are diameters</p></statement>
+		<solution>
+          <p>
+            Connect 3 circular arcs.
+          </p>
+
+          <image source="images/asset-5-2-1c.png"/>
+		</solution>
 	</task>
 	<task>
 		<statement><p>Quadrilateral (Can you make it a square?)</p></statement>
+		<solution>
+          <p>
+            We can make a quadrilateral by connecting 4 circular arcs.
+          </p>
+
+          <image source="images/asset-5-2-1d.png"/>
+          <p>
+            We can make it a square if each arc has equal length and if each interior angle is equal.
+          </p>
+		</solution>
 	</task>
 </exercise>
 

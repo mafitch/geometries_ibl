@@ -10,6 +10,24 @@
 <lemma>
 	<title>Hyperbolic Parallel Corollary</title>
 	<statement><p>Given a line and a point not on that line there exists infinitely many lines through that point parallel to the given line.</p></statement>
+	<proof>
+		<p>
+		Axiom 5-1-1 gives us the below setup save for <m>d</m>:
+		</p>
+
+		<image source="images/geometries-5-3-1-image" />
+
+		<p>
+		Here we have the line <m>a</m> and point <m>A</m> where <m>b</m> and
+		<m>c</m> are the two parallel lines to <m>a</m> through <m>A</m>. We add
+		to the setup the line <m>d</m> between <m>b</m> and <m>c</m> as shown
+		above. For any <m>d</m> as shown above, it will not intersect <m>a</m>, as
+		that would require either of <m>d\cap b\ne A</m> or <m>d\cap c\ne A</m> to
+		exist, which would violate axiom 1. As we can fit an arbitrarily large
+		number of lines between <m>b</m> and <m>c</m> in the manner of <m>d</m>,
+		there are infinitely many lines parallel to <m>a</m> through <m>A</m>.
+		</p>
+	</proof>
 </lemma>
 
 <lemma>
@@ -41,6 +59,56 @@
 	<statement>
 		<p>Consider the following illustrated in <xref ref="figure-alsoleft" />. <m>\ell</m> is the right sensed parallel to <m>n</m> at <m>P.</m> Let <m>S</m> be on <m>\ell</m> to the left of <m>P.</m> Suppose line <m>m</m> through <m>S</m> is the sensed parallel to <m>n</m> at <m>S.</m> Show that if <m>T</m> is on <m>m</m> to the left of <m>S</m> then <m>m</m> must be below <m>\stackrel{\longleftrightarrow}{TP}</m> to the right of <m>T.</m> Further if <m>U</m> on <m>\ell</m> such that <m>U-S-P</m> and <m>A=\stackrel{\longleftrightarrow}{TP} \cap n</m>, then sensed parallel <m>m</m> must be above <m>\stackrel{\longleftrightarrow}{SA}</m> to the right of <m>A</m> and above <m>\stackrel{\longleftrightarrow}{UA}.</m> </p>
 	</statement>
+  <proof>
+    <p>
+      First, we prove that <m>m</m> must be below <m>\overleftrightarrow{TP}</m>
+      to the right of <m>T</m>.
+    </p>
+
+    <image source="images/asset-5-3-7a.png"/>
+    <p>
+      Place a point <m>Q</m> on <m>\ell</m> to the right of <m>P</m> and a point
+      <m>R</m> on <m>m</m> to the right of <m>P</m>. By Axiom 1, there exists a
+      line <m>k=\overleftrightarrow{PQ}</m>.
+    </p>
+
+    <image source="images/asset-5-3-7b.png"/>
+    <p>
+      Now, we have triangle <m>\triangle SQR</m> with <m>S-P-Q</m>. Notice that
+      <m>\overleftrightarrow{TP}</m> intersects <m>\triangle SQR</m> at
+      <m>P</m>. So, by Pasch's Axiom, <m>\overleftrightarrow{TP}</m> must
+      intersect <m>\overline{RQ}</m> or <m>\overline{SR}</m>. But, Axiom 1
+      prevents <m>\overleftrightarrow{TP}</m> from intersecting
+      <m>\overline{SR}</m>. So, it must intersect <m>\overline{RQ}</m>. Note
+      that <m>\overleftrightarrow{TP}</m> cannot intersect <m>m</m> to the right
+      of <m>\overline{RQ}</m> since that would also violate Axiom 1. So,
+      <m>m</m> must be below <m>\overleftrightarrow{TP}</m> on the right side of
+      <m>T</m>.
+    </p>
+
+    <p>
+      Now, we prove the second part. Letting
+      <m>A=\overleftrightarrow{TP}\cap n</m>, suppose for the sake of
+      contradiction that <m>m</m> is below <m>\overleftrightarrow{SA}</m> at
+      some point to the right of <m>A</m>. Then, there exists a point <m>B</m>
+      on <m>\overleftrightarrow{SA}</m> that is above <m>m</m>. Since <m>A</m>
+      lies on <m>n</m> and <m>n</m> is below <m>m</m>, by the Plane Separation
+      Postulate, where <m>m</m> is the separating line,
+      <m>\overleftrightarrow{SA}</m> must intersect <m>m</m> at some point
+      <m>C</m>. Now, we have two different lines that connect <m>S</m> and
+      <m>C</m>, which violates Axiom 1. So, <m>m</m> must be above
+      <m>\overleftrightarrow{SA}</m> on the right of <m>A</m>.
+    </p>
+
+    <image source="images/asset-5-3-7c.png"/>
+    <p>
+      Also note that if <m>\overleftrightarrow{SA}</m> <q>bounces</q> off of
+      <m>n</m> at <m>A</m>, this violates that the angle of a line is
+      <m>\pi</m>. We apply this reasoning to show why <m>m</m> must be above
+      <m>\overleftrightarrow{UA}</m> as well, since the line cannot bounce off
+      of <m>n</m> at <m>A</m> and go above <m>m</m>.
+    </p>
+  </proof>
 </lemma>
 
 <figure label="alsoleft" xml:id="figure-alsoleft">
@@ -94,12 +162,56 @@
 <lemma>
 	<title>Crossbar for Omega Triangles</title>
 	<statement><p>If a line <m>k</m> contains a vertex and an interior point of an omega triangle, it intersects the side opposite the vertex.</p></statement>
+	<proof>
+		<p>
+		Construct and omega triangle <m>\triangle AB\omega</m> with a point
+		<m>P</m> in the interior.
+		</p>
+
+		<image source="images/asset-5-3-16a.png"/>
+		<p>
+		Let <m>k=\overleftrightarrow{AP}</m>. First, we note that <m>k</m> cannot
+		intersect <m>\overleftrightarrow{AB}</m> or
+		<m>\overleftrightarrow{A\omega}</m> by Axiom 1. Further,
+		<m>\overleftrightarrow{A\omega}</m> is the sensed parallel to
+		<m>\overleftrightarrow{B\omega}</m> through <m>A</m>. For the sake of
+		contradiction, suppose <m>k</m> does not intersect
+		<m>\overleftrightarrow{B\omega}</m>. Then, <m>k</m> is parallel to
+		<m>\overleftrightarrow{B\omega}</m> through <m>A</m> and lies under
+		<m>\overleftrightarrow{A\omega}</m> to the right of <m>A</m>. This
+		contradicts that <m>\overleftrightarrow{A\omega}</m> is the sensed
+		parallel to <m>\overleftrightarrow{B\omega}</m> through <m>A</m>. So,
+		<m>k</m> must intersect <m>\overleftrightarrow{B\omega}</m>.
+		</p>
+	</proof>
 </lemma>
 
 <exercise>
 	<statement>
 		<p>Does a version of Pasch's Axiom work for omega triangles?</p>
 	</statement>
+	<solution>
+		<p>
+		Pasch's Axiom states that if a line <m>l</m> intersects
+		<m>\triangle ABC</m> at a point <m>D</m> such that
+		<m>A</m>-<m>D</m>-<m>B</m>, then <m>l</m> must intersect
+		<m>\overline{AC}</m> or <m>\overline{BC}</m>.
+		</p>
+
+		<image source="images/geometries-5-3-17-image" />
+
+		<p>
+		Take the above Omega Triangle. For the <m>A</m> parallel, any <m>l</m>
+		intersecting it is either that parallel itself, intersecting
+		<m>\overline{AB}</m>, or intersecting the opposite parallel. The same
+		applies to any <m>l</m> intersecting the <m>B</m> parallel. However, in
+		the <m>\overline{AB}</m> case, here is the possibility that the
+		intersecting <m>l</m> is parallel to the other two parallels, and this is
+		where Pasch's Axiom fails for Omega Triangles. If the line through
+		<m>\overline{AB}</m> is guaranteed to not be a third parallel, the Axiom
+		holds; otherwise it only works for lines intersecting the parallel sides.
+		</p>
+	</solution>
 </exercise>
 
 <exercise>
@@ -111,6 +223,39 @@
 <lemma>
 	<title>Omega Triangle Exterior Angle</title>
 	<statement><p>An exterior angle of an omega triangle is greater than the opposite interior angle.</p></statement>
+	<proof>
+		<p>
+		Consider the omega triangle <m>\triangle AB\omega</m>. Place point
+		<m>C</m> on <m>\overleftrightarrow{A\omega}</m> such that
+		<m>C-A-\omega</m> and place point <m>D</m> on
+		<m>\overleftrightarrow{B\omega}</m> such that <m>D-B-\omega</m>.
+		</p>
+
+		<image source="images/asset-5-3-19a.png"/>
+		<p>
+		For the sake of contradiction, suppose
+		<m>m\angle DBA\leq m\angle BA\omega</m>. From the previous checkpoint, we
+		know that <m>m\angle DBA \neq m\angle BA\omega</m>. So, we just need to
+		show that <m>m\angle DBA \nless m\angle BA\omega</m>. By the Angle
+		Construction Postulate, we can construct ray <m>\overrightarrow{AE}</m> in
+		the interior of <m>\triangle AB\omega</m> such that
+		<m>\angle DBA\cong\angle BAE</m>.
+		</p>
+
+		<image source="images/asset-5-3-19b.png"/>
+		<p>
+		By the crossbar theorem for omega triangles, ray
+		<m>\overrightarrow{AE}</m> must intersect
+		<m>\overleftrightarrow{B\omega}</m> at a point <m>F</m>. Indeed,
+		<m>\angle DBA</m> is an exterior angle to the <em>regular</em> triangle
+		<m>\triangle ABF</m> at vertex <m>B</m>. So, by the exterior angle
+		theorem, <m>m\angle DBA \gt m\angle BAF</m>. But, by construction these
+		angles are congruent. Hence, a contradiction is reached and therefore
+		<md>
+			m\angle DBA \gt m\angle BA\omega.
+		</md>
+		</p>
+	</proof>
 </lemma>
 
 <lemma>
@@ -121,6 +266,42 @@
 <lemma>
 	<title>Angle-Angle Congruency</title>
 	<statement><p>Two omega triangles are congruent if corresponding pairs of angles are congruent.</p></statement>
+	<proof>
+		<p>
+		Construct the following Omega Triangles, where
+		<m>\angle\omega_{1}AB\cong\angle\omega_{2}CD</m> and
+		<m>\angle\omega_{1}BA\cong\angle\omega_{2}DC</m>
+		</p>
+
+		<image source="images/geometries-5-3-21-image-1" />
+
+		<p>
+		Suppose that <m>|\overline{AB}|&gt;|\overline{CD}|</m>. Then construct
+		<m>X\in\overline{AB}</m> such that <m>\overline{AX}\cong\overline{CD}</m>,
+		and let <m>\overrightarrow{\omega_1X}</m> be the sensed parallel to
+		<m>\overrightarrow{\omega_1A}</m> and <m>\overrightarrow{\omega_1B}</m>
+		through <m>X</m>.
+		</p>
+
+		<image source="images/geometries-5-3-21-image-2" />
+
+		<p>
+		By AS congruence, we have that
+		<m>\triangle\omega_{1}AX\cong\triangle\omega_{2}CD</m> From this, we have
+		<m>\angle\omega_{1}XA\cong\angle\omega_{2}DC</m>. As
+		<m>\angle\omega_{1}XA</m> is exterior to <m>\triangle\omega_{1}BX</m>, and
+		congruent to <m>\angle\omega_{1}BA</m>. However, this violates either of
+		our regular or Omega Triangle exterior angle theorems, so
+		<m>|\overline{AB}|\not&gt;|\overline{CD}|</m>.
+		</p>
+
+		<p>
+		If we suppose <m>|\overline{AB}|&lt;|\overline{CD}|</m>, we get
+		<m>|\overline{AB}|\not&lt;|\overline{CD}|</m> by a similar proof. Thus,
+		<m>|\overline{AB}|=|\overline{CD}|</m>, and we have that
+		<m>\triangle\omega_{1}AB\cong\triangle\omega_{2}CD</m> by AS congruence.
+		</p>
+	</proof>
 </lemma>
 
 </section>
