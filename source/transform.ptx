@@ -145,6 +145,21 @@
 	<corollary>
 		<title>Isometries preserve betweeness</title>
 		<statement><p>For any isometry <m>T</m>, if <m>A-B-C</m> then <m>T(A)-T(B)-T(C).</m></p></statement>
+		<proof>
+			<p>
+			Let <m>A</m>, <m>B</m>, and <m>C</m> be three colinear points such that
+			<m>A-B-C</m>.
+			</p>
+
+			<p>
+			For any isometry <m>T</m>,
+			<m>||T(A)T(C)|| = ||AC|| = ||AB|| + ||BC|| = ||T(A)T(B)|| + ||T(B)T(C)||</m>.
+			</p>
+
+			<p>
+			Therefore isometries preserve betweeness.
+			</p>
+		</proof>
 	</corollary>
 
 	<theorem>
@@ -282,6 +297,24 @@
 	<theorem>
 		<title>Similarity preserves colinearity</title>
 		<statement><p>For any similarity <m>T</m>, if <m>A</m>, <m>B</m>, and <m>C</m> are colinear, then <m>T(A),</m> <m>T(B),</m> and <m>T(C)</m> are colinear.</p></statement>
+		<proof>
+			<p>
+			Let <m>A</m>, <m>B</m>, and <m>C</m> be colinear such that <m>A-B-C</m>.
+			</p>
+
+			<p>
+			Suppose that <m>T(A)</m>, <m>T(B)</m>, and <m>T(C)</m> are not colinear
+			for some similarity <m>T</m>. Then we have <m>\triangle T(A)T(B)T(C)</m>.
+			By the Triangle Inequality, ||T(A)T(C)|| &lt; ||T(A)T(B)|| + ||T(B)T(C)||.
+			Therefore
+			<m>\frac{||T(A)T(C)||}{k} &lt; \frac{||T(A)T(B)||}{k}+ \frac{||T(B)T(C)||}{k}</m>.
+			So <m>||AC|| &lt; ||AB|| + ||BC||</m>, a contradiction.
+			</p>
+
+			<p>
+			Therefore any similarity <m>T</m> must preserve colinearity.
+			</p>
+		</proof>
 	</theorem>
 
 	<corollary>
@@ -345,6 +378,22 @@
 	<theorem>
 		<title>Similarity preserves circle similarity</title>
 		<statement><p>For any similarity <m>T</m>, circles are mapped to circles.</p></statement>
+		<proof>
+			<p>
+			Consider a circle <m>C</m> with center <m>A</m>. For any similarity
+			<m>T</m>, there must exist some <m>T(A) = A_{T}</m>, since similarities
+			are one-to-one.
+			</p>
+
+			<p>
+			Similarities scale segments uniformly, so for any point <m>B</m> on
+			<m>C</m>, <m>||AB||/k = ||T(A)T(B)||</m> for some <m>k</m>.
+			</p>
+
+			<p>
+			Thus <m>T(C)</m> is still a circle.
+			</p>
+		</proof>
 	</theorem>
 
 	<lemma>

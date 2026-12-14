@@ -62,15 +62,38 @@
 	</introduction>
 	<task>
 		<statement><p>Construct a line and select a point not on that line. Construct two lines through that point parallel to the given line.</p></statement>
+		<solution>
+			<image source="images/5_2_asset-1.png">
+				<shortdescription>A line AB with two parallel lines EF and EI.</shortdescription>
+			</image>
+		</solution>
 	</task>
 	<task>
 		<statement><p>How many lines through that point parallel to the given line could be constructed?</p></statement>
+		<solution>
+			<p>
+			Infinitely many lines.
+			</p>
+		</solution>
 	</task>
 	<task>
 		<statement><p>Do any of these parallel lines have special properties? Properties might be easier to describe in terms of the model.</p></statement>
+		<solution>
+			<p>
+			Some parallel lines seem to get closer to the original line than others.
+			</p>
+		</solution>
 	</task>
 	<task>
 		<statement><p>Construct two parallel lines. For ease make them large and close in the model. What seems to be true about the distance between the parallel lines?</p></statement>
+		<solution>
+			<p>
+			Parallel lines do not seem to be equidistant everywhere in the model.
+			</p>
+			<image source="images/5_2_asset-2.png">
+				<shortdescription>Two parallel lines in the Poincaré disc model.</shortdescription>
+			</image>
+		</solution>
 	</task>
 </exercise>
 

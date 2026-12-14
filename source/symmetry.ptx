@@ -340,6 +340,17 @@
 		<statement>
 			<p>Draw some regular <m>n</m>-gon. Color in the <m>n</m>-gon so that the colored figure maintains the rotational symmetries, but not the reflectional symmetries.</p>
 		</statement>
+		<solution>
+			<image source="images/4_4_asset.png">
+				<shortdescription>An equilateral triangle made up of six right triangle segments, each of which have a vertex at the midpoint of the larger triangle.</shortdescription>
+			</image>
+			<p>
+				Every other
+				smaller triangle segment is colored black, so the triangle can rotate
+				around its midpoint, but no longer has reflectional symmetry without
+				mismatching the colored segments.
+			</p>
+		</solution>
 	</exercise>
 
 	<exercise>
@@ -361,12 +372,28 @@
 		<statement>
 			<p>Draw a figure that has translational symmetry.</p>
 		</statement>
+		<solution>
+			<image source="images/4_4_asset-2.png">
+				<shortdescription>A line.</shortdescription>
+			</image>
+			<p>
+				A line can be translated along itself.
+			</p>
+		</solution>
 	</exercise>
 
 	<exercise>
 		<statement>
 			<p>Draw a figure that has translational symmetry and reflectional symmetry.</p>
 		</statement>
+		<solution>
+			<image source="images/4_4_asset-2.png">
+				<shortdescription>A line.</shortdescription>
+			</image>
+			<p>
+				A line can be translated along itself and reflected along any line orthogonal to it.
+			</p>
+		</solution>
 	</exercise>
 
 	<exercise>
@@ -391,6 +418,14 @@
 		<statement>
 			<p>Draw a figure that has dilational symmetry.</p>
 		</statement>
+		<solution>
+			<image source="images/4_4_asset-2.png">
+				<shortdescription>A line.</shortdescription>
+			</image>
+			<p>
+			A line can be dilated and remain the same line.
+			</p>
+		</solution>
 	</exercise>
 
 </subsection>

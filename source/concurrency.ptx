@@ -282,7 +282,7 @@
 					Hence, two medians intersect at a point two-thirds of the way down both medians.
 				</p>
 
-				<image src="medians"/>
+				<image source="images/medians"/>
 		</proof>
 	</lemma>
 
@@ -305,7 +305,7 @@
 
 			Therefore the medians of a triangle all intersect at one point.
 
-			<image src="threemedians"/>
+			<image source="images/threemedians"/>
 			</p>
 		</proof>
 	</theorem>
@@ -313,7 +313,7 @@
 	<theorem>
 		<statement><p>A point is on the angle bisector of an angle if and only if it is equidistant from both sides of the angle.</p></statement>
 		<proof>
-			<image source="images/anglebisectors1.png">
+			<image source="images/anglebisectors1.png" >
 				<shortdescription>3-3-16 Image</shortdescription>
 			</image>
 
@@ -355,6 +355,58 @@
 	<theorem>
 		<title>Angle bisectors</title>
 		<statement><p>Prove the conjecture about the angle bisectors.</p></statement>
+		<proof>
+			<p>
+			Conjecture: all three angle bisectors intersect at one point interior to
+			the triangle.
+			</p>
+
+			<p>
+			Consider <m>\triangle ABC</m>. By crossbar, the bisector through
+			<m>\angle A</m> must intersect <m>\overline{BC}</m> at a point <m>D</m>.
+			Then, by crossbar for <m>\triangle ABD</m>, the bisector for
+			<m>\angle B</m> must intersect <m>\overline{AD}</m>. Since
+			<m>\overline{AD}</m> is interior to <m>\triangle ABC</m>, the intersection
+			of the two angle bisectors is interior to <m>\triangle ABC</m>.
+			</p>
+			<image source="images/asset.png">
+				<shortdescription>Triangle ABC with intersecting bisectors of angle BAC and angle ABC.</shortdescription>
+			</image>
+			<p>
+			Similarly, we know the bisector of <m>\angle C</m> must intersect the
+			bisectors of <m>\angle A</m> and <m>\angle B</m> at points interior to
+			<m>\triangle ABC</m>.
+			</p>
+			<image source="images/asset-2.png">
+				<shortdescription>Triangle ABC with intersecting bisectors of angle BAC and angle ACB.</shortdescription>
+			</image>
+			<image source="images/asset-3.png">
+				<shortdescription>Triangle ABC with intersecting bisectors of angle ABC and angle ACB.</shortdescription>
+			</image>
+			<p>
+			Are all three intersections at the same point?
+			</p>
+
+			<p>
+			Consider the point of intersection <m>E</m> for the bisectors of
+			<m>\angle A</m> and <m>\angle B</m>. Since <m>E</m> is on the bisector of
+			<m>\angle A</m>, <m>E</m> must be equidistant from <m>\overline{AB}</m>
+			and <m>\overline{AC}</m>.
+			</p>
+			<image source="images/asset-4.png">
+				<shortdescription>The point of intersection E is equadistant from AB and AC.</shortdescription>
+			</image>
+			<p>
+			Since <m>E</m> is also on the bisector of <m>\angle B</m>, the distance
+			from <m>E</m> to <m>\overline{AB}</m> must be equal to the distance of
+			<m>E</m> to <m>\overline{BC}</m>. Thus <m>E</m> is equidistant from both
+			sides of <m>\angle C</m>, and <m>E</m> is the point of intersection for
+			all three angle bisectors of <m>\triangle ABC</m>.
+			</p>
+			<image source="images/asset-5.png">
+				<shortdescription>The point of intersection for all three angle bisectors is equadistant from all sides of the triangle.</shortdescription>
+			</image>
+		</proof>
 	</theorem>
 
 	<corollary>
@@ -365,7 +417,7 @@
 			</p>
 		</statement>
 		<proof>
-			<image src="anglebisectors2.png"/>
+			<image source="images/anglebisectors2.png"/>
 			<p>
 				Proof of <m>\implies</m>: Suppose that <m>l_{1}</m> is an angle bisector
 				of <m>\angle{BAC}</m> and the perpendicular bisector of

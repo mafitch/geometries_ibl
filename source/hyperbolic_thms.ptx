@@ -47,6 +47,46 @@
 
 <corollary>
 	<statement><p>The angle of parallelism is the same on the left and right.</p></statement>
+	<proof>
+		<p>
+		Let <m>\angle AB\Omega_{1}</m> and <m>\angle AB\Omega_{2}</m> be the
+		angles of parallelism on the left and right to line <m>l</m> at point
+		<m>B</m>, where <m>A</m> is on <m>l</m>.
+		</p>
+		<image source="images/5_3_asset-1.png">
+			<shortdescription>Line l with triangle ABO1 and ABO2.</shortdescription>
+		</image>
+		<p>
+		Assume that <m>m\angle AB\Omega_{1} &gt; m\angle AB\Omega_{2}</m>. By the
+		Angle Addition Postulate, there exists a point <m>C_{0}</m> in the
+		interior of <m>\angle AB\Omega_{1}</m> such that
+		<m>m\angle ABC_{0} = m\angle AB\Omega_{2}</m> and
+		<m>m\angle ABC_{0} + m\angle C_{0} B\Omega_{1} = m\angle AB\Omega_{1}</m>.
+		</p>
+
+		<p>
+		Since <m>\angle ABC_{0}</m> is less than the angle of parallelism at
+		<m>B</m>, the line through <m>B</m> and <m>C_{0}</m> must intersect with
+		<m>l</m> at some point <m>C</m>.
+		</p>
+		<image source="images/5_3_asset-2.png">
+			<shortdescription>The line through BC0 intersects with l at point C.</shortdescription>
+		</image>
+		<p>
+		By angle-side-angle, <m>\triangle ABC \cong \triangle AB\Omega_{2}</m>, a
+		contradiction. A finite triangle and an omega triangle cannot be
+		congruent. Thus our assumption that
+		<m>m\angle AB\Omega_{1} &gt; m\angle AB\Omega_{2}</m> is wrong, and
+		<m>m\angle AB\Omega_{1} \leq m\angle AB\Omega_{2}</m>.
+		</p>
+
+		<p>
+		By a similar proof, we can show that
+		<m>m\angle AB\Omega_{1} \geq m\angle AB\Omega_{2}</m>. So
+		<m>m\angle AB\Omega_{1} = m\angle AB\Omega_{2}</m>, and the angle of
+		parallelism is the same on the left and right.
+		</p>
+	</proof>
 </corollary>
 
 <theorem>
@@ -261,6 +301,38 @@
 <lemma>
 	<title>Angle-Side Congruency</title> 
 	<statement><p>Two omega triangles are congruent if the length of the finite sides and the measure of one pair of corresponding angles are congruent.</p></statement>
+	<proof>
+		<p>
+		Consider <m>\triangle AB\Omega_{1}</m> and <m>\triangle CD\Omega_{2}</m>
+		where <m>\overline{AB}\cong \overline{CD}</m> and
+		<m>\angle A \cong \angle C</m>.
+		</p>
+		<image source="images/5_3_asset-3.png">
+			<shortdescription>Triangles ABO1 and CDO2.</shortdescription>
+		</image>
+		<p>
+		Assume that <m>m\angle B &lt; m\angle D</m>. By the Angle Addition
+		Postulate, there exists a point <m>E_{0}</m> interior to
+		<m>\triangle CD\Omega_{2}</m> such that <m>m\angle B = m\angle CDE_{0}</m>
+		and <m>m\angle CDE_{0} + m\angle E_{0}D\Omega_{2} = m\angle D</m>. By
+		crossbar of omega triangles, the line through <m>D</m> and <m>E_{0}</m>
+		must intersect <m>\overline{C\Omega_2}</m> at some point <m>E</m>.
+		</p>
+		<image source="images/5_3_asset-4.png">
+			<shortdescription>The line through D, E0, and E.</shortdescription>
+		</image>
+		<p>
+		By angle-side-angle, <m>\triangle AB\Omega_{2} \cong \triangle CDE</m>.
+		However, a finite triangle cannot be congruent to an omega triangle. Thus
+		<m>m\angle B \geq m\angle D</m>. Similarly,
+		<m>m\angle B \leq m\angle D</m>.
+		</p>
+
+		<p>
+		Therefore <m>m\angle B = m\angle D</m> and
+		<m>\triangle AB\Omega_{1} \cong \triangle CD\Omega_{2}</m>.
+		</p>
+	</proof>
 </lemma>
 
 <lemma>

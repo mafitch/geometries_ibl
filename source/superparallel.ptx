@@ -129,6 +129,43 @@
 	<statement>
 		<p>Parallel lines are not everywhere equidistant.</p>
 	</statement>
+	<proof>
+		<p>
+		Let <m>l</m> and <m>m</m> be parallel lines.
+		</p>
+
+		<p>
+		Assume that <m>l</m> and <m>m</m> are everywhere equidistant. Then, for
+		any two <m>A</m> and <m>B</m> on <m>l</m>, here exists <m>C</m> and
+		<m>D</m> on <m>m</m> so for line segments <m>\overline{AC}</m> and
+		<m>\overline{BD}</m> orthogonal to <m>l</m>,
+		<m>||\overline{AC}|| = ||\overline{BD}||</m>. These create Saccheri
+		quadrilateral <m>ABDC</m>.
+		</p>
+		<image source="images/5_4_asset-1.png">
+			<shortdescription>Saccheri quadrilateral ABDC with base l and summit m.</shortdescription>
+		</image>
+		<p>
+		Consider the line segment <m>\overline{EF}</m>, where <m>E</m> is the
+		midpoint of <m>\overline{AB}</m> and <m>F</m> is the midpoint of
+		<m>\overline{CD}</m>. We know that <m>\overline{EF}</m> is orthogonal to
+		both <m>l</m> and <m>m</m>.
+		</p>
+		<image source="images/5_4_asset-2.png">
+			<shortdescription>Segment EF bisects both AB and CD. It is orthogonal to both l and m.</shortdescription>
+		</image>
+		<p>
+		However, since <m>l</m> and <m>m</m> are everywhere equidistant and
+		<m>\overline{EF}</m> is orthogonal to <m>l</m>,
+		<m>||\overline{AC}|| = ||\overline{EF}||</m> and <m>AEFC</m> is a Saccheri
+		quadrilateral. Therefore <m>\angle CFE</m> must be acute, a contradiction.
+		</p>
+
+		<p>
+		Therefore parallels <m>l</m> and <m>m</m> must not be everywhere
+		equidistant.
+		</p>
+	</proof>
 </theorem>
 
 <theorem>
