@@ -74,7 +74,7 @@
     </page>
   </latex>
 
-  <html platform="web">
+  <html platform="web" visibility="public">
     <!-- The platform above could also be "runestone" -->
 
     <baseurl href="https://mafitch.github.io/tech_math/" />

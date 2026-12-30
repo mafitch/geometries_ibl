@@ -37,17 +37,17 @@
 		<p>Goal: develop a rotation about a point <m>[x_0,y_0]^T</m> using the following steps.</p>
 	</introduction>
 	<task> 
-		<statement>Find a transformation that moves <m>[x_0,y_0]^T</m> to the origin.
+		<statement><p>Find a transformation that moves <m>[x_0,y_0]^T</m> to the origin.</p>
 		</statement>
 	</task>
 	<task> 
-		<statement>Find a transformation that moves <m>[x_0,y_0]^T</m> to the origin then rotates by <m>\phi</m>. </statement>
+		<statement><p>Find a transformation that moves <m>[x_0,y_0]^T</m> to the origin then rotates by <m>\phi</m>.</p> </statement>
 	</task>
 	<task> 
-		<statement>Find a transformation that moves <m>[x_0,y_0]^T</m> to the origin, rotates by <m>\phi,</m> then returns the origin to <m>[x_0,y_0]^T</m>. </statement>
+		<statement><p>Find a transformation that moves <m>[x_0,y_0]^T</m> to the origin, rotates by <m>\phi,</m> then returns the origin to <m>[x_0,y_0]^T</m>. </p></statement>
 	</task>
 	<task> 
-		<statement>State, using matrix notation, a transformation that rotates the plane about a point <m>[x_0,y_0]^T</m> by <m>\phi</m>. </statement>
+		<statement><p>State, using matrix notation, a transformation that rotates the plane about a point <m>[x_0,y_0]^T</m> by <m>\phi</m>. </p></statement>
 	</task>
 </exercise>
 
@@ -56,16 +56,16 @@
 		<p>Goal: develop a reflection about a vertical line given by <m>x=a</m>  using the following steps.</p>
 	</introduction>
 	<task> 
-		<statement>Find a transformation that move the line <m>x=a</m> to the <m>y</m>-axis.</statement>
+		<statement><p>Find a transformation that move the line <m>x=a</m> to the <m>y</m>-axis.</p></statement>
 	</task>
 	<task> 
-		<statement>Find a transformation that move the line <m>x=a</m> to the <m>y</m>-axis, then reflects the plane over the <m>y</m>-axis.</statement>
+		<statement><p>Find a transformation that move the line <m>x=a</m> to the <m>y</m>-axis, then reflects the plane over the <m>y</m>-axis.</p></statement>
 	</task>
 	<task> 
-		<statement>Find a transformation that move the line <m>x=a</m> to the <m>y</m>-axis, reflects the plane over the <m>y</m>-axis, then returns the <m>y</m>-axis to the line <m>x=a.</m></statement>
+		<statement><p>Find a transformation that move the line <m>x=a</m> to the <m>y</m>-axis, reflects the plane over the <m>y</m>-axis, then returns the <m>y</m>-axis to the line <m>x=a.</m></p></statement>
 	</task>
 	<task> 
-		<statement>State, using matrix notation, a transformation that reflects about an arbitrary vertical line <m>x=a.</m></statement>
+		<statement><p>State, using matrix notation, a transformation that reflects about an arbitrary vertical line <m>x=a.</m></p></statement>
 	</task>
 </exercise>
 
@@ -74,16 +74,16 @@
 		<p>Goal: develop a reflection about a horizontal line given by <m>y=b</m> using the following steps.</p>
 	</introduction>
 	<task>
-		<statement>Find a transformation that move the line <m>y=b</m> to the <m>x</m>-axis.</statement>
+		<statement><p>Find a transformation that move the line <m>y=b</m> to the <m>x</m>-axis.</p></statement>
 	</task>
 	<task>
-		<statement>Find a transformation that move the line <m>y=b</m> to the <m>x</m>-axis, then reflects the plane over the <m>x</m>-axis.</statement>
+		<statement><p>Find a transformation that move the line <m>y=b</m> to the <m>x</m>-axis, then reflects the plane over the <m>x</m>-axis.</p></statement>
 	</task>
 	<task>
-		<statement>Find a transformation that move the line <m>y=b</m> to the <m>x</m>-axis, reflects the plane over the <m>x</m>-axis, then returns the <m>x</m>-axis to the line <m>y=b.</m></statement>
+		<statement><p>Find a transformation that move the line <m>y=b</m> to the <m>x</m>-axis, reflects the plane over the <m>x</m>-axis, then returns the <m>x</m>-axis to the line <m>y=b.</m></p></statement>
 	</task>
 	<task>
-		<statement>State, using matrix notation, a transformation that reflects about an arbitrary horizontal line <m>y=b.</m></statement>
+		<statement><p>State, using matrix notation, a transformation that reflects about an arbitrary horizontal line <m>y=b.</m></p></statement>
 	</task>
 </exercise>
 
